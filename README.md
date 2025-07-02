@@ -2,9 +2,9 @@
 
 # <div align="center">ATTIRIA</div>
 
-## Attiria - Nobrero Clone: An E-commerce Web Application
+## Attiria - Nobero Clone: An E-commerce Web Application
 
-This project is a full-stack e-commerce web application, a clone of the Nobrero website, built using React for the frontend and Django with Django Rest Framework for the backend. It also includes a Scrapy spider to scrape product data from the original Nobrero website.
+This project is a full-stack e-commerce web application, a clone of the Nobero website, built using React for the frontend and Django with Django Rest Framework for the backend. It also includes a Scrapy spider to scrape product data from the original Nobero website.
 
 <div align="center"><img src="App.png"/></div>
 
