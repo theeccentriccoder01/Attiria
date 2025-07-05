@@ -28,6 +28,8 @@ This project is a full-stack e-commerce web application, a clone of the Nobero w
  </p>
  </div>
 
+ [![Open Source Helpers](https://www.codetriage.com/eccentriccoder01/attiria/badges/users.svg)](https://www.codetriage.com/eccentriccoder01/attiria)
+
 ## Table of Contents
 
   * [Features](https://www.google.com/search?q=%23features)
