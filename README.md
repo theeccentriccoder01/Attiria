@@ -13,22 +13,22 @@ This project is a full-stack e-commerce web application, a clone of the Nobero w
 
 [![Open Source Love svg1](https://badges.frapsoft.com/os/v1/open-source.svg?v=103)](https://github.com/ellerbrock/open-source-badges/)
 ![PRs Welcome](https://img.shields.io/badge/PRs-Welcome-brightgreen.svg?style=flat)
-![Visitors](https://api.visitorbadge.io/api/Visitors?path=eccentriccoder01%2FAttiria%20&countColor=%23263759&style=flat)
-![GitHub Forks](https://img.shields.io/github/forks/eccentriccoder01/Attiria)
-![GitHub Repo Stars](https://img.shields.io/github/stars/eccentriccoder01/Attiria)
-![GitHub Contributors](https://img.shields.io/github/contributors/eccentriccoder01/Attiria)
-![GitHub Last Commit](https://img.shields.io/github/last-commit/eccentriccoder01/Attiria)
-![GitHub Repo Size](https://img.shields.io/github/repo-size/eccentriccoder01/Attiria)
-![GitHub Total Lines](https://sloc.xyz/github/eccentriccoder01/Attiria)
-![Github](https://img.shields.io/github/license/eccentriccoder01/Attiria)
-![GitHub Issues](https://img.shields.io/github/issues/eccentriccoder01/Attiria)
-![GitHub Closed Issues](https://img.shields.io/github/issues-closed-raw/eccentriccoder01/Attiria)
-![GitHub Pull Requests](https://img.shields.io/github/issues-pr/eccentriccoder01/Attiria)
-![GitHub Closed Pull Requests](https://img.shields.io/github/issues-pr-closed/eccentriccoder01/Attiria)
+![Visitors](https://api.visitorbadge.io/api/Visitors?path=theeccentriccoder%2FAttiria%20&countColor=%23263759&style=flat)
+![GitHub Forks](https://img.shields.io/github/forks/theeccentriccoder/Attiria)
+![GitHub Repo Stars](https://img.shields.io/github/stars/theeccentriccoder/Attiria)
+![GitHub Contributors](https://img.shields.io/github/contributors/theeccentriccoder/Attiria)
+![GitHub Last Commit](https://img.shields.io/github/last-commit/theeccentriccoder/Attiria)
+![GitHub Repo Size](https://img.shields.io/github/repo-size/theeccentriccoder/Attiria)
+![GitHub Total Lines](https://sloc.xyz/github/theeccentriccoder/Attiria)
+![Github](https://img.shields.io/github/license/theeccentriccoder/Attiria)
+![GitHub Issues](https://img.shields.io/github/issues/theeccentriccoder/Attiria)
+![GitHub Closed Issues](https://img.shields.io/github/issues-closed-raw/theeccentriccoder/Attiria)
+![GitHub Pull Requests](https://img.shields.io/github/issues-pr/theeccentriccoder/Attiria)
+![GitHub Closed Pull Requests](https://img.shields.io/github/issues-pr-closed/theeccentriccoder/Attiria)
  </p>
  </div>
 
- [![Open Source Helpers](https://www.codetriage.com/eccentriccoder01/attiria/badges/users.svg)](https://www.codetriage.com/eccentriccoder01/attiria)
+ [![Open Source Helpers](https://www.codetriage.com/theeccentriccoder/attiria/badges/users.svg)](https://www.codetriage.com/theeccentriccoder/attiria)
 
 ## Table of Contents
 
@@ -204,6 +204,6 @@ This project is open-source and available under the MIT License.
 
 ## 📞 Contact
 
-Developed by [Eccentric Explorer](https://eccentriccoder01.github.io/Me)
+Developed by [Eccentric Explorer](https://theeccentriccoder.github.io/Me)
 
 Feel free to reach out with any questions or feedback\!
